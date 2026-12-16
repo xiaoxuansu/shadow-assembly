@@ -24,7 +24,7 @@ Three scrap objects spin into place; the wall shadow snaps into a complete bird;
 
 ## Done
 
-- Scaffold only. Not yet opened in an editor.
+- Scaffold plus first runtime scripts in `Assets/Scripts/ShadowAssembly` (PICO runtime probe, silhouette IoU matcher, snapping dial). Not yet compiled in an editor.
 - Added to the PICO Space portal (2026-12-16); repo public; spike plan in `docs/SHADOW-SPIKE.md`.
 
 ## Next
